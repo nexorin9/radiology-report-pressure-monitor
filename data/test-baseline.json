@@ -1,0 +1,87 @@
+[
+  {
+    "checkType": "X光",
+    "stageDurations": {
+      "appointment": 30,
+      "checkIn": 15,
+      "examination": 10,
+      "reportWriting": 20,
+      "review": 10,
+      "signOff": 5
+    },
+    "thresholds": {
+      "normal": 30,
+      "attention": 45,
+      "warning": 60,
+      "alert": 90
+    }
+  },
+  {
+    "checkType": "CT",
+    "stageDurations": {
+      "appointment": 60,
+      "checkIn": 20,
+      "examination": 15,
+      "reportWriting": 30,
+      "review": 15,
+      "signOff": 10
+    },
+    "thresholds": {
+      "normal": 60,
+      "attention": 90,
+      "warning": 120,
+      "alert": 180
+    }
+  },
+  {
+    "checkType": "MRI",
+    "stageDurations": {
+      "appointment": 120,
+      "checkIn": 30,
+      "examination": 30,
+      "reportWriting": 45,
+      "review": 20,
+      "signOff": 10
+    },
+    "thresholds": {
+      "normal": 120,
+      "attention": 180,
+      "warning": 240,
+      "alert": 360
+    }
+  },
+  {
+    "checkType": "B超",
+    "stageDurations": {
+      "appointment": 30,
+      "checkIn": 10,
+      "examination": 15,
+      "reportWriting": 15,
+      "review": 10,
+      "signOff": 5
+    },
+    "thresholds": {
+      "normal": 30,
+      "attention": 45,
+      "warning": 60,
+      "alert": 90
+    }
+  },
+  {
+    "checkType": "DR",
+    "stageDurations": {
+      "appointment": 25,
+      "checkIn": 10,
+      "examination": 8,
+      "reportWriting": 15,
+      "review": 8,
+      "signOff": 5
+    },
+    "thresholds": {
+      "normal": 25,
+      "attention": 40,
+      "warning": 55,
+      "alert": 80
+    }
+  }
+]
